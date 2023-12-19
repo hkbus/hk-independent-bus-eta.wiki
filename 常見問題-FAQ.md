@@ -10,6 +10,8 @@ Q1: Can you show more information about arrival distance, Wi-Fi service exist or
 
 Ans: Possible if it is provided by open data. Otherwise it is impossible to show you with "zero legal risk".
 
+
+
 問題2：為什麼特別線 XX / 新路線 YY / 新站 ZZ 還未在 hkbus 上出現？
 
 答: 巴士公司路線有變時 update open data 周不時有甩漏，
@@ -19,6 +21,8 @@ GTFS update 一個 delay，
 每條路線淨係用 open data 睇，
 睇唔睇到合時資料都好似抽獎咁，
 好彩或者緣份到就睇到㗎啦 🥲
+
+
 
 問題3：為什麼循環線的車站顯示有點古怪？
 
