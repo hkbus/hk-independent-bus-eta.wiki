@@ -1,6 +1,6 @@
 # HKbus.app 常見問題 FAQ
 
-問題1：可唔可以睇埋 巴士到站距離、有無 Wi-Fi、正常班次/特別班次、______？
+### 問題1：可唔可以睇埋 巴士到站距離、有無 Wi-Fi、正常班次/特別班次、______？
 
 答：開放數據有就可能畀到你睇，
 否則無可能「零法律風險」畀到你睇。
@@ -12,7 +12,7 @@ Ans: Possible if it is provided by open data. Otherwise it is impossible to show
 
 
 
-問題2：為什麼特別線 XX / 新路線 YY / 新站 ZZ 還未在 hkbus 上出現？
+### 問題2：為什麼特別線 XX / 新路線 YY / 新站 ZZ 還未在 hkbus 上出現？
 
 答: 巴士公司路線有變時 update open data 周不時有甩漏，
 GTFS update 一個 delay，
@@ -24,7 +24,7 @@ GTFS update 一個 delay，
 
 
 
-問題3：為什麼循環線的車站顯示有點古怪？
+### 問題3：為什麼循環線的車站顯示有點古怪？
 
 答：例如城巴702線係運輸署到係來回線，但城巴就當循環線
 
