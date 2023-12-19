@@ -32,3 +32,10 @@ GTFS update 一個 delay，
 
 GTFS 係有齊 城巴 常規線 嘅資料
 但係夾埋 城巴 ETA 畀嘅站位就好難 match
+
+
+
+媒體報導：
+https://hk.news.yahoo.com/%E5%B0%88%E8%A8%AA%EF%BD%9C%E5%AD%9D%E5%AD%90%E5%89%B5%E7%84%A1%E5%BB%A3%E5%91%8A%E5%B7%B4%E5%A3%ABapp%E6%9C%8D%E4%BE%8D%E9%98%BF%E5%AA%BD-%E6%AF%8F%E6%97%A5%E9%80%BE%E8%90%AC%E4%BA%BA%E4%BD%BF%E7%94%A8%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%BB%A4%E7%A4%BE%E6%9C%83%E9%96%8B%E5%BF%83%E5%95%B2-080859674.html
+
+https://youtu.be/yHbNTucl4lg
