@@ -9,7 +9,7 @@
 ### 3. 為什麼循環線的車站顯示有點古怪？例如城巴702線於運輸署有來回程，但城巴就當作循環線？
 原因是城巴提供路線資料到資料一站通時，只有來回程(inbound/outbound)而沒有分開正常／常規班次及特別班次的行車路線。路線資料難以跟到站預報的巴士站相配對而出現問題。
 
-### 4.除了網頁版外，有沒有app版本？
+### 4. 除了網頁版外，有沒有app版本？
 有，請到以下網址下載。
 * 網頁版：[https://hkbus.app](https://hkbus.app)
 * Android: [https://play.google.com/store/apps/details?id=app.hkbus](https://play.google.com/store/apps/details?id=app.hkbus)
