@@ -1,11 +1,14 @@
 # hkbus.app 常見問題 FAQ
 
 ### 1. 除了網頁版外，有沒有app版本？
-有，請到以下網址下載。
-* 網頁版：<https://hkbus.app>
-* Android：<https://play.google.com/store/apps/details?id=app.hkbus>
-* iOS：<https://apps.apple.com/app/id1612184906>
-* Wear OS：<https://play.google.com/store/apps/details?id=com.loohp.hkbuseta>
+有，請到以下網址下載：
+
+| 版本 | 最新版本 | 系統要求 | 鏈接 |
+| - | - | - | - |
+| 網頁版 | | | <https://hkbus.app> |
+| Android | 2.6.1 | Android 5.0或以上 | <https://play.google.com/store/apps/details?id=app.hkbus> |
+| iOS | 6.0 | iOS 13／iPadOS 13／macOS 11或以上 | <https://apps.apple.com/app/id1612184906> |
+| WearOS | 1.7.1 | Android 7.0或以上 | <https://play.google.com/store/apps/details?id=com.loohp.hkbuseta> |
 
 ### 2. hkbus.app提供那些交通工具的到站預報資料？
 hkbus.app提供以下公共服務營辦商的到站預報資料：
@@ -105,7 +108,7 @@ hkbus.app並未提供以下公共服務營辦商的到站預報資料：
 > 3. 選擇你希望給予的權限：[永遠]、[使用App期間]、[下次詢問] 或 [永不]
 
 ### 10. 在常用欄內的巴士線，可否自行調動欄位位置？
-依序前往 [設定] ＞ [個性化設定] ＞ [管理收藏]，可以在該版面 Drag & Drop 調整班次次序。
+依序前往 [設定] ＞ [個性化設定] ＞ [管理收藏]，可以在該版面拖曳調整班次次序。
 
 ### 11. 我可以怎樣支持hkbus.app的營運？
 請到[Patreon專頁](https://www.patreon.com/hkbus)隨緣樂助。
