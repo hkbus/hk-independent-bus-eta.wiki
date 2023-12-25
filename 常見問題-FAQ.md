@@ -3,7 +3,7 @@
 ### 1. 除了網頁版外，有沒有app版本？
 有，請到以下網址下載：
 
-| 版本 | 最新版本 | 系統要求 | 鏈接 |
+| 平台 | 最新版本 | 系統要求 | 鏈接 |
 | - | - | - | - |
 | 網頁版 | | | <https://hkbus.app> |
 | Android | 2.6.1 | Android 5.0或以上 | <https://play.google.com/store/apps/details?id=app.hkbus> |
