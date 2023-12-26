@@ -124,6 +124,10 @@ hkbus.app並未提供以下公共服務營辦商的到站預報資料：
 ### 11. 可否顯示車輛到站時間？
 設定-> 個性化設定 -> 報時格式
 
+![Show Time](https://github.com/hkbus/hk-independent-bus-eta/assets/152949070/249c2ce6-c132-483e-8c61-4b43d7b931da)
+
+![報時格式](https://github.com/hkbus/hk-independent-bus-eta/assets/152949070/249c2ce6-c132-483e-8c61-4b43d7b931da)
+
 ### 12. 我可以怎樣支持hkbus.app的營運？
 請到[Patreon專頁](https://www.patreon.com/hkbus)隨緣樂助。
 
