@@ -122,10 +122,10 @@ hkbus.app並未提供以下公共服務營辦商的到站預報資料：
 依序前往 [設定] ＞ [個性化設定] ＞ [管理收藏]，可以在該版面拖曳調整班次次序。
 
 ### 11. 可否顯示車輛到站時間？
-設定-> 個性化設定 -> 報時格式
 
 ![Show Time](https://github.com/hkbus/hk-independent-bus-eta/assets/152949070/249c2ce6-c132-483e-8c61-4b43d7b931da)
 
+設定-> 個性化設定 -> 報時格式
 ![報時格式](https://github.com/hkbus/hk-independent-bus-eta/assets/152949070/6d67f047-7e92-4108-99ed-c9b0d18dc1ca)
 
 ### 12. 我可以怎樣支持hkbus.app的營運？
@@ -146,4 +146,4 @@ https://youtu.be/yHbNTucl4lg
 
 https://archive.today/2023.12.07-123143/https://www.dcfever.com/news/readnews.php?id=36525
 
-** 商業電台：在晴朗的一天出發 2023-12-25
+**商業電台：在晴朗的一天出發 2023-12-25**
