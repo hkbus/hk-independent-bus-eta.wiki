@@ -136,14 +136,14 @@ hkbus.app並未提供以下公共服務營辦商的到站預報資料：
 # 媒體報道
 **「專訪｜孝子創無廣告巴士App服侍阿媽 每日逾萬人使用：希望令社會開心啲」，Yahoo!新聞，29-11-2023**
 
-https://hk.news.yahoo.com/%E5%B0%88%E8%A8%AA%EF%BD%9C%E5%AD%9D%E5%AD%90%E5%89%B5%E7%84%A1%E5%BB%A3%E5%91%8A%E5%B7%B4%E5%A3%ABapp%E6%9C%8D%E4%BE%8D%E9%98%BF%E5%AA%BD-%E6%AF%8F%E6%97%A5%E9%80%BE%E8%90%AC%E4%BA%BA%E4%BD%BF%E7%94%A8%EF%BC%9A%E5%B8%8C%E6%9C%9B%E4%BB%A4%E7%A4%BE%E6%9C%83%E9%96%8B%E5%BF%83%E5%95%B2-080859674.html
+<http://archive.today/2w7kY>
 
 **「冇廣告全能巴士資訊 App〡 hkbus.app 創辦人 為阿媽 工餘時間自製實時交通資訊app〡巴士 小巴 地鐵 輕鐵 一app睇晒〡幫人慳10秒 攬下家人都開心〡整合方便 時間準確 〡」，GadgetGang HK，18-12-2023**
 
-https://youtu.be/yHbNTucl4lg
+<https://youtu.be/yHbNTucl4lg>
 
-**DC fever: 無廣告巴士app用後感**
+**「免費無廣告巴士 App 用後感：一定好用過官方！」，DC Fever，1-12-2023**
 
-https://archive.today/2023.12.07-123143/https://www.dcfever.com/news/readnews.php?id=36525
+<http://archive.today/2WJgw>
 
-**商業電台：在晴朗的一天出發 2023-12-25**
+**「在晴朗的一天出發」電台訪問，商業電台，25-12-2023**
