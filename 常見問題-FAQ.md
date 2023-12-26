@@ -141,3 +141,5 @@ https://youtu.be/yHbNTucl4lg
 **DC fever: 無廣告巴士app用後感**
 
 https://archive.today/2023.12.07-123143/https://www.dcfever.com/news/readnews.php?id=36525
+
+** 商業電台：在晴朗的一天出發 2023-12-25
