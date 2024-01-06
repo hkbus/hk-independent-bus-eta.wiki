@@ -139,7 +139,11 @@ hkbus.app _並未_ 提供以下公共服務營辦商的到站預報資料：
 
 ![報時格式](https://github.com/hkbus/hk-independent-bus-eta/assets/152949070/6d67f047-7e92-4108-99ed-c9b0d18dc1ca)
 
-### 12. 我可以怎樣支持hkbus.app的營運？<a id='Q12'></a>
+### 12. 如果一個巴士站位置，有三間公司都設有站點，係app內車站會分開三個站的名稱，想問可以合併嗎？<a id='Q12'></a>
+
+呢種情況建議用路線收藏整合
+
+### 13. 我可以怎樣支持hkbus.app的營運？<a id='Q13'></a>
 請到[Patreon專頁](https://www.patreon.com/hkbus)隨緣樂助。
 
 ***
