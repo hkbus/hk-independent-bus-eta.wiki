@@ -155,11 +155,10 @@ hkbus.app _並未_ 提供以下公共服務營辦商的到站預報資料：
 ***
 
 # 媒體報道
-** 自製雞蛋妹版！香港人為媽媽整免費巴士app，竟然講：免費的最貴｜hkbus.app 2024-02-11**
 
-<https://www.youtube.com/watch?v=qUVQ7K6qdZ4>
 
 **「專訪｜孝子創無廣告巴士App服侍阿媽 每日逾萬人使用：希望令社會開心啲」，Yahoo!新聞，29-11-2023**
+
 <http://archive.today/2w7kY>
 
 **「冇廣告全能巴士資訊 App〡 hkbus.app 創辦人 為阿媽 工餘時間自製實時交通資訊app〡巴士 小巴 地鐵 輕鐵 一app睇晒〡幫人慳10秒 攬下家人都開心〡整合方便 時間準確 〡」，GadgetGang HK，18-12-2023**
@@ -171,3 +170,11 @@ hkbus.app _並未_ 提供以下公共服務營辦商的到站預報資料：
 <http://archive.today/2WJgw>
 
 **「在晴朗的一天出發」電台訪問，商業電台，25-12-2023**
+
+** 自製雞蛋妹版！香港人為媽媽整免費巴士app，竟然講：免費的最貴｜hkbus.app 2024-02-11**
+
+<https://www.youtube.com/watch?v=qUVQ7K6qdZ4>
+
+** 職場夢想家｜IT男分文不收創「無廣告巴士App」 只因老人家唔識飛走廣告｜JobsDB 2024-02-16**
+
+<https:hk.jobsdb.com/career-advice/article/it男分文不收創無廣告巴士app-只因老人家唔識飛走廣告>
