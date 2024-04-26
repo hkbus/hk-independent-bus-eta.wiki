@@ -9,8 +9,8 @@
 | 網頁版 | | | <https://hkbus.app> |
 | Android | 2.7.5 | Android 5.0 或以上 | <https://play.google.com/store/apps/details?id=app.hkbus> |
 | iOS | 7.1 | iOS 13 / iPadOS 13 / macOS 11 或以上 | <https://apps.apple.com/app/id1612184906> |
-| WearOS | 2.0.3 | WearOS 3 (Android 11) 或以上<br>手機輔助程式：Android 7.0 或以上 | <https://play.google.com/store/apps/details?id=com.loohp.hkbuseta> |
-| WatchOS | 2.0.3 | WatchOS 8.5 或以上<br>手機輔助程式：iOS 16.0 或以上 | <https://apps.apple.com/app/id6475241017> |
+| WearOS | 2.0.3 | WearOS 3 (Android 11) 或以上<br>手機程式：Android 8.0 或以上 | <https://play.google.com/store/apps/details?id=com.loohp.hkbuseta> |
+| WatchOS | 2.0.3 | WatchOS 8.5 或以上<br>手機程式：iOS 15.2 或以上 | <https://apps.apple.com/app/id6475241017> |
 
 ### 2. hkbus.app提供那些交通工具的到站預報資料？<a id='Q2'></a>
 hkbus.app提供以下公共服務營辦商的到站預報資料：
@@ -23,10 +23,11 @@ hkbus.app提供以下公共服務營辦商的到站預報資料：
 * 居民巴士NR331/NR331S/NR917/NR918/NR945線
 * 港鐵（迪士尼綫除外）
 * 輕鐵
+* 部分持牌渡輪航線
 
 hkbus.app _並未_ 提供以下公共服務營辦商的到站預報資料：
-* 紅色小巴（沒有固定路線）
-* 持牌渡輪 （尚未引入）
+* 紅色非專綫小巴（沒有固定路線）
+* 部分持牌渡輪航線 （部分尚未引入）
 * 香港電車（香港電車並沒有開放到站預報資料到資料一站通）
 * 港鐵迪士尼綫（迪士尼綫尚未提供到站預報服務）
 * 居民巴士（包括愉景灣及珀麗灣客運，NR331/NR331S/NR917/NR918/NR945線除外）
