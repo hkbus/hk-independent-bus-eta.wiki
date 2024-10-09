@@ -184,4 +184,4 @@ hkbus.app _並未_ 提供以下公共服務營辦商的到站預報資料：
 
 **職場夢想家｜IT男分文不收創「無廣告巴士App」 只因老人家唔識飛走廣告｜JobsDB 2024-02-16**
 
-<https:hk.jobsdb.com/career-advice/article/it男分文不收創無廣告巴士app-只因老人家唔識飛走廣告>
+<https://hk.jobsdb.com/career-advice/article/it男分文不收創無廣告巴士app-只因老人家唔識飛走廣告>
