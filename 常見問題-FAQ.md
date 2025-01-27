@@ -9,8 +9,8 @@
 | 網頁版 | | | <https://hkbus.app> |
 | Android | 2.7.5 | Android 11.0 或以上 | <https://play.google.com/store/apps/details?id=app.hkbus> |
 | iOS | 9.0 | iOS 15 / iPadOS 15 / macOS 11 或以上 | <https://apps.apple.com/app/id1612184906> |
-| WearOS | 2.4.15 | WearOS 3 (Android 11) 或以上<br>手機程式：Android 8.0 或以上 | <https://play.google.com/store/apps/details?id=com.loohp.hkbuseta> |
-| WatchOS | 2.4.15 | WatchOS 8.5 或以上<br>手機程式：iOS 15.2 或以上 | <https://apps.apple.com/app/id6475241017> |
+| WearOS | 2.4.16 | WearOS 3 (Android 11) 或以上<br>手機程式：Android 8.0 或以上 | <https://play.google.com/store/apps/details?id=com.loohp.hkbuseta> |
+| WatchOS | 2.4.16 | WatchOS 8.5 或以上<br>手機程式：iOS 15.2 或以上 | <https://apps.apple.com/app/id6475241017> |
 
 ### 2. hkbus.app提供那些交通工具的到站預報資料？<a id='Q2'></a>
 hkbus.app提供以下公共服務營辦商的到站預報資料：
