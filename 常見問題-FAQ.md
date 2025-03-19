@@ -7,8 +7,8 @@
 | 平台 | 最新版本 | 系統要求 | 鏈接 |
 | - | - | - | - |
 | 網頁版 | | | <https://hkbus.app> |
-| Android | 2.7.5 | Android 11.0 或以上 | <https://play.google.com/store/apps/details?id=app.hkbus> |
-| iOS | 9.0 | iOS 15 / iPadOS 15 / macOS 11 或以上 | <https://apps.apple.com/app/id1612184906> |
+| Android | 2.9.3 | Android 11.0 或以上 | <https://play.google.com/store/apps/details?id=app.hkbus> |
+| iOS | 11.0 | iOS 15 / iPadOS 15 / macOS 11 或以上 | <https://apps.apple.com/app/id1612184906> |
 | WearOS | 2.4.21 | WearOS 3 (Android 11) 或以上<br>手機程式：Android 8.0 或以上 | <https://play.google.com/store/apps/details?id=com.loohp.hkbuseta> |
 | WatchOS | 2.4.21 | WatchOS 8.5 或以上<br>手機程式：iOS 15.2 或以上 | <https://apps.apple.com/app/id6475241017> |
 
