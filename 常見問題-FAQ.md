@@ -7,10 +7,10 @@
 | 平台 | 最新版本 | 系統要求 | 鏈接 |
 | - | - | - | - |
 | 網頁版 | | | <https://hkbus.app> |
-| Android | 2.9.3 | Android 11.0 或以上 | <https://play.google.com/store/apps/details?id=app.hkbus> |
-| iOS | 11.0 | iOS 15 / iPadOS 15 / macOS 11 或以上 | <https://apps.apple.com/app/id1612184906> |
-| WearOS | 2.5.12 | WearOS 3 (Android 11) 或以上<br>手機程式：Android 8.0 或以上 | <https://play.google.com/store/apps/details?id=com.loohp.hkbuseta> |
-| WatchOS | 2.5.12 | WatchOS 9.0 或以上<br>手機程式：iOS 15.2 或以上 | <https://apps.apple.com/app/id6475241017> |
+| Android | 2.10.6 | Android 11.0 或以上 | <https://play.google.com/store/apps/details?id=app.hkbus> |
+| iOS | 23 | iOS 16.4 / iPadOS 16.4 / macOS 12.0 或以上 | <https://apps.apple.com/app/id1612184906> |
+| WearOS | 2.7.6 | WearOS 3 (Android 11) 或以上<br>手機程式：Android 8.0 或以上 | <https://play.google.com/store/apps/details?id=com.loohp.hkbuseta> |
+| WatchOS | 2.7.6 | WatchOS 9.0 或以上<br>手機程式：iOS 15.2 或以上 | <https://apps.apple.com/app/id6475241017> |
 
 ### 2. hkbus.app提供那些交通工具的到站預報資料？<a id='Q2'></a>
 hkbus.app提供以下公共服務營辦商的到站預報資料：
@@ -56,8 +56,8 @@ hkbus.app _並未_ 提供以下公共服務營辦商的到站預報資料：
 
 如發現資料一站通或空間數據平台的路線資料有誤，可直接聯絡[運輸署](https://www.td.gov.hk/tc/contact_us/index.html)或[1823](https://www.1823.gov.hk)。
 
-### 5. 為什麼循環線的車站顯示有點古怪？例如城巴702線於運輸署有來回程，但城巴就當作循環線？為什麼隧巴171於堅拿道東車費有錯？<a id='Q5'></a>
-原因是城巴提供路線資料到資料一站通時，沒有正常／常規班次及特別班次的行車路線資料，並把所有行車路線巴士站整合成一條。只有來回程資料下難以跟到站預報的巴士站相配對而出現錯配問題。
+### 5. 為什麼城巴路線的車站顯示有點古怪？例如城巴37A﹑37B以「置富」總站為終點站，但hkbus.app以「置富花園 1- 7 座, 置富道」中途站為終點站？<a id='Q5'></a>
+原因是城巴提供路線資料到資料一站通時，沒有正常／常規班次及特別班次的行車路線資料，並把所有行車路線巴士站整合成一條。被整合的資料難以跟到站預報的巴士站相配對而出現錯配問題。
 
 ### 6. 為什麼有些行車路線沒有詳細走線，只用直線把站與站連起？<a id='Q6'></a>
 有可能是該行車路線尚未收錄到[空間數據共享平台](https://portal.csdi.gov.hk/csdi-webpage/)。該平台暫時只有九巴、龍運巴士、城巴及新大嶼山巴士的詳細走線。故任何不是上述4間公司的巴士路線、所有小巴路線、或任何最近更新之路線及改道後的行車路線均未有詳盡走線提供。
@@ -167,7 +167,7 @@ hkbus.app _並未_ 提供以下公共服務營辦商的到站預報資料：
 
 **「專訪｜孝子創無廣告巴士App服侍阿媽 每日逾萬人使用：希望令社會開心啲」，Yahoo!新聞，29-11-2023**
 
-<http://archive.today/2w7kY>
+<http://archive.today/2023.11.29-150050/https://hk.news.yahoo.com/專訪｜孝子創無廣告巴士app服侍阿媽-每日逾萬人使用：希望令社會開心啲-080859674.html>
 
 **「冇廣告全能巴士資訊 App〡 hkbus.app 創辦人 為阿媽 工餘時間自製實時交通資訊app〡巴士 小巴 地鐵 輕鐵 一app睇晒〡幫人慳10秒 攬下家人都開心〡整合方便 時間準確 〡」，GadgetGang HK，18-12-2023**
 
@@ -175,7 +175,7 @@ hkbus.app _並未_ 提供以下公共服務營辦商的到站預報資料：
 
 **「免費無廣告巴士 App 用後感：一定好用過官方！」，DC Fever，1-12-2023**
 
-<http://archive.today/2WJgw>
+<http://archive.today/2023.12.07-123143/https://www.dcfever.com/news/readnews.php?id=36525>
 
 **「在晴朗的一天出發」電台訪問，商業電台，25-12-2023**
 
@@ -185,4 +185,4 @@ hkbus.app _並未_ 提供以下公共服務營辦商的到站預報資料：
 
 **職場夢想家｜IT男分文不收創「無廣告巴士App」 只因老人家唔識飛走廣告｜JobsDB 2024-02-16**
 
-<https://hk.jobsdb.com/career-advice/article/it男分文不收創無廣告巴士app-只因老人家唔識飛走廣告>
+<http://archive.today/2025.05.12-142247/https://hk.jobsdb.com/career-advice/article/it男分文不收創無廣告巴士app-只因老人家唔識飛走廣告>
